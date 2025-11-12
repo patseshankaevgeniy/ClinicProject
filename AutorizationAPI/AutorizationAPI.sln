@@ -4,6 +4,9 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 VisualStudioVersion = 17.14.36623.8 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Autorization.API", "Autorization.API\Autorization.API.csproj", "{5E3CA5B9-9901-4671-BB03-7E7A7BEC4552}"
+	ProjectSection(ProjectDependencies) = postProject
+		{42FAD48A-790D-4ED9-B3A6-702ECBE3CD15} = {42FAD48A-790D-4ED9-B3A6-702ECBE3CD15}
+	EndProjectSection
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Authorization.BLL", "Authorization.BLL\Authorization.BLL.csproj", "{42FAD48A-790D-4ED9-B3A6-702ECBE3CD15}"
 EndProject
