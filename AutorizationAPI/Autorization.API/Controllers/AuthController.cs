@@ -2,7 +2,6 @@
 using Authorization.BLL.Services.Interfaces;
 using Autorization.API.Constants;
 using Autorization.API.Dtos;
-using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace Autorization.API.Controllers;
@@ -17,7 +16,7 @@ public class AuthController(IAuthService _authService) : ControllerBase
         var result = await _authService.SignUpAsync(new SignUpModel 
         {
             Email = signUpDto.Email,
-            UserName = signUpDto.UserName,
+            ReEnteredPassword = signUpDto.ReEnteredPassword,
             Password = signUpDto.Password
         });
         
@@ -28,7 +27,6 @@ public class AuthController(IAuthService _authService) : ControllerBase
         return Ok(authResultDto);
     }
 
-    [AllowAnonymous]
     [HttpPost(RouteCostants.SignInRoute)]
     public async Task<ActionResult<AuthResultDto>> SignInAsync(SignInDto signInDto)
     {
